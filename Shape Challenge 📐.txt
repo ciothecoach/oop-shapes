@@ -1,0 +1,15 @@
+Shape Challenge 📐
+Python'da Shape, Rectangle ve Circle için bir class hiyerarşisi oluşturarak temel özellikler, override edilen methodlar ve alan/çevre hesaplama fonksiyonlarını implement etmektir.
+
+Şekiller 📐
+🎯 Görev Tanımı
+Python'da Shape, Rectangle ve Circle class’larından oluşan bir hiyerarşi kurmak, temel attribute ve methodları tanımlamak ve alt class’larda alan/çevre hesaplamalarını implement etmektir.
+
+🔍 İzlenecek Adımlar
+Shape class’ını name ve color attribute’larıyla oluşturun.
+say_name methodunu Shape içinde tanımlayın.
+Rectangle class’ını Shape’ten inherit ederek width ve height attribute’larını ekleyin.
+Rectangle içinde say_name, area ve perimeter methodlarını implement edin.
+Circle class’ını Shape’ten inherit edip radius attribute’unu ekleyin.
+Circle içinde say_name, area ve perimeter methodlarını yazın.
+make pytest komutu ile testleri çalıştırarak doğrulayın.
